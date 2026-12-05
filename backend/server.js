@@ -6,6 +6,11 @@ const PORT = 5000
 
 app.use(express.json()) // read JSON from request body
 
+// Home route: shows that the backend is running
+app.get('/', (req, res) => {
+  res.send('Student Management API is running. Student data: /api/students')
+})
+
 // All student URLs start with /api/students
 app.use('/api/students', studentRoutes)
 
