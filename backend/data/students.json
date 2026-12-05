@@ -1,0 +1,4 @@
+[
+  { "name": "Rahim", "studentId": "101", "email": "rahim@gmail.com", "department": "SWE", "semester": "5", "phone": "01711111111" },
+  { "name": "Karim", "studentId": "102", "email": "karim@gmail.com", "department": "CSE", "semester": "3", "phone": "01722222222" }
+]
